@@ -20,9 +20,8 @@ Designed for streamers and content creators who want a wider field of view (by p
 ## 🎮 Compatibility
 
 Tested and confirmed working on:
-* **Beat Saber 1.40.8**
-* **Beat Saber 1.44.3**
-* **Beat Saber 1.46.0**
+* **Beat Saber 1.40.0 - 1.40.8**
+* _Maybe can work on 1.44.2+_
 
 ### Dependencies
 * **BSIPA** (`^4.3.0`)
