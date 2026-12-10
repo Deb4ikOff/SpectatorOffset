@@ -1,0 +1,12 @@
+{
+  "id": "SpectatorOffset",
+  "name": "Spectator Offset",
+  "author": "Deb4ik",
+  "version": "1.2.0",
+  "description": "Adds position and rotation offset to spectator camera",
+  "gameVersion": "^1.40.0",
+  "dependsOn": {
+    "BSIPA": "^4.3.0",
+    "BeatSaberMarkupLanguage": "^1.12.0"
+  }
+}

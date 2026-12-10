@@ -1,0 +1,69 @@
+<vertical xmlns:xsi="http://w3.org"
+          xsi:noNamespaceSchemaLocation="https://github.io"
+          child-control-height="false"
+          child-expand-height="false"
+          spacing="0.8"
+          pad-left="6"
+          pad-right="6">
+
+  <bool-setting text="Enabled"
+                value="Enabled"
+                get-event="refresh-values"
+                apply-on-change="true" />
+
+  <horizontal pad-top="1">
+    <text text="Position Offset (meters)" font-size="3.8" bold="true" align="Center" />
+  </horizontal>
+
+  <slider-setting text="Offset X (Left / Right)"
+                  value="OffsetX"
+                  min="-2" max="2" increment="0.05"
+                  show-buttons="true"
+                  get-event="refresh-values"
+                  apply-on-change="true" />
+
+  <slider-setting text="Offset Y (Down / Up)"
+                  value="OffsetY"
+                  min="-2" max="2" increment="0.05"
+                  show-buttons="true"
+                  get-event="refresh-values"
+                  apply-on-change="true" />
+
+  <slider-setting text="Offset Z (Back / Forward)"
+                  value="OffsetZ"
+                  min="-3" max="2" increment="0.05"
+                  show-buttons="true"
+                  get-event="refresh-values"
+                  apply-on-change="true" />
+
+  <horizontal pad-top="1">
+    <text text="Camera Rotation (degrees)" font-size="3.8" bold="true" align="Center" />
+  </horizontal>
+
+  <slider-setting text="Rotation X (Pitch)"
+                  value="RotationX"
+                  min="-45" max="45" increment="0.05"
+                  show-buttons="true"
+                  get-event="refresh-values"
+                  apply-on-change="true" />
+
+  <slider-setting text="Rotation Y (Yaw)"
+                  value="RotationY"
+                  min="-45" max="45" increment="0.05"
+                  show-buttons="true"
+                  get-event="refresh-values"
+                  apply-on-change="true" />
+
+  <slider-setting text="Rotation Z (Roll)"
+                  value="RotationZ"
+                  min="-30" max="30" increment="0.05"
+                  show-buttons="true"
+                  get-event="refresh-values"
+                  apply-on-change="true" />
+
+  <horizontal pad-top="3" spacing="6" child-expand-width="false">
+    <button text="Save" on-click="save-settings" pref-width="35" pref-height="9" />
+    <button text="Reset" on-click="reset-settings" pref-width="35" pref-height="9" />
+  </horizontal>
+
+</vertical>
