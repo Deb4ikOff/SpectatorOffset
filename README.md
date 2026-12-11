@@ -4,6 +4,8 @@ A lightweight Beat Saber PC mod that lets you adjust the desktop spectator camer
 
 Designed for streamers and content creators who want a wider field of view (by pulling the camera back) or need to compensate for natural head tilt while playing — with near-zero impact on FPS or GPU usage.
 
+![screenshot](./Screenshot.png)
+
 ---
 
 ## ✨ Features
@@ -21,7 +23,7 @@ Designed for streamers and content creators who want a wider field of view (by p
 
 Tested and confirmed working on:
 * **Beat Saber 1.40.0 - 1.40.8**
-* _Maybe can work on 1.44.2+_
+* _Maybe can work on 1.44.3+_
 
 ### Dependencies
 * **BSIPA** (`^4.3.0`)
@@ -55,6 +57,15 @@ Settings are automatically saved to `Beat Saber\UserData\SpectatorOffset.json`:
 ```
 
 * **`ReloadKey`**: Unity `KeyCode` integer used to hot-reload the config file in-game (default: `287` = `F6`).
+
+|KeyCode|Button|KeyCode|Button|
+|---|---|---|---|
+|`282`|`F1`|`288`|`F7`|
+|`283`|`F2`|`289`|`F8`|
+|`284`|`F3`|`290`|`F9`|
+|`285`|`F4`|`291`|`F10`|
+|`286`|`F5`|`292`|`F11`|
+|`287`|`F6`|`293`|`F12`|
 
 ---
 
