@@ -42,21 +42,21 @@
 
   <slider-setting text="Rotation X (Pitch)"
                   value="RotationX"
-                  min="-45" max="45" increment="0.05"
+                  min="-45" max="45" increment="0.5"
                   show-buttons="true"
                   get-event="refresh-values"
                   apply-on-change="true" />
 
   <slider-setting text="Rotation Y (Yaw)"
                   value="RotationY"
-                  min="-45" max="45" increment="0.05"
+                  min="-45" max="45" increment="0.5"
                   show-buttons="true"
                   get-event="refresh-values"
                   apply-on-change="true" />
 
   <slider-setting text="Rotation Z (Roll)"
                   value="RotationZ"
-                  min="-30" max="30" increment="0.05"
+                  min="-30" max="30" increment="0.5"
                   show-buttons="true"
                   get-event="refresh-values"
                   apply-on-change="true" />
