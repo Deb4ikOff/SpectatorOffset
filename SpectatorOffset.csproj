@@ -5,7 +5,7 @@
     <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
     <OutputType>Library</OutputType>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <BeatSaberDir>C:\Users\Akali\BSManager\BSInstances\1.40.8</BeatSaberDir>
+    <BeatSaberDir>C:\Users\Akali\BSManager\BSInstances\Main (1.40.8)</BeatSaberDir>
   </PropertyGroup>
   
   <ItemGroup>
